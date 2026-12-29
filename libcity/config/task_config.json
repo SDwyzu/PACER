@@ -1,0 +1,16 @@
+{
+    "traffic_state_pred": {
+        "allowed_model": [
+            "PACER"
+        ],
+        "allowed_dataset": [
+            "PeMS04", "PeMS07", "PeMS08",
+            "NYCTaxi", "T-Drive", "CHIBike"
+        ],
+        "PACER": {
+            "dataset_class": "PACERDataset",
+            "executor": "PACERExecutor",
+            "evaluator": "TrafficStateEvaluator"
+        }
+    }
+}

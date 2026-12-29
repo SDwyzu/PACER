@@ -1,0 +1,26 @@
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Experiment outputs and logs
+libcity/log/
+libcity/cache/*
+!libcity/cache/dataset_cache/
+libcity/cache/dataset_cache/*
+!libcity/cache/dataset_cache/dtw_*.npy
+!libcity/cache/dataset_cache/pattern_keys_*.npy
+
+# Raw datasets are downloaded separately (see README)
+raw_data/*
+!raw_data/README.md
+!raw_data/*/
+!raw_data/*/config.json
+
+# Local artifacts
+*.npz
+*.log
+
+# Root-level short-path hop matrices written at runtime
+/*.npy
